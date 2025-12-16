@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+
+# runtime artifacts
+outputs/*
+logs/*
+keys/keystore.json
+keys/*.bin
+
+# keep placeholders
+!outputs/.gitkeep
+!logs/.gitkeep
+!keys/.gitkeep
